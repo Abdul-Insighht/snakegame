@@ -1,5 +1,10 @@
 # Hand-Gesture Controlled Snake Game (OpenCV + MediaPipe + Pygame)
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Pygame](https://img.shields.io/badge/Pygame-OpenCV%20%2B%20MediaPipe-green)](https://www.pygame.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
+
 Classic Snake game played completely touchlessly using **MediaPipe** webcam hand-motion tracking, frame-skipping optimization, and gesture cooldown debouncing in **Pygame**.
 
 ## Key Features
